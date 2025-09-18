@@ -1,8 +1,6 @@
 # 情绪小智
 一款由 AI 驱动的动画聊天 Android/iOS 客户端。目前支持小智平台。
 
-![img](./assets/screenshot-1.jpg)
-![img](./assets/screenshot-2.jpg)
 ![img](./assets/screenshot-3.jpg)
 ![img](./assets/screenshot-4.jpg)
 
