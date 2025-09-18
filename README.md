@@ -20,6 +20,18 @@
 4. 继续第二部，点击创建动画打开会话全屏聊天；
 5. 长按动画界面显示对话日志窗口。
 
+## 源码编译
+
+``` bash
+git clone https://github.com/koofio/emotionzhi.git
+
+cd emotionzhi
+flutter pub get
+
+flutter run
+```
+
+
 ## 技术概述
 
 ### 语音聊天流程
